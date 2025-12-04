@@ -1,10 +1,10 @@
-# Password Strength Visualizer 🔐  
+# Password Strength Visualizer  
 A simple and clean web app that checks password strength, gives improvement tips, and generates a user-based strong suggested password.  
 It includes a modern UI and a one-click “Copy Suggested Password” feature.
 
 ---
 
-## 🚀 Features
+## Features
 - Real-time password strength detection  
 - Smart improvement suggestions  
 - User-based strong password generator  
@@ -14,7 +14,7 @@ It includes a modern UI and a one-click “Copy Suggested Password” feature.
 
 ---
 
-## 🖥️ Tech Used
+## Tech Used
 - HTML  
 - CSS  
 - JavaScript  
@@ -23,7 +23,7 @@ No frameworks. No backend. Fully front-end.
 
 ---
 
-## 📸 Preview
+## Preview
 Type any password and see:
 - Strength bar  
 - Weak / Moderate / Good / Strong level  
@@ -31,11 +31,11 @@ Type any password and see:
 - Auto-generated strong version  
 
 ---
-
-
+## live demo
+https://yogeshag12.github.io/password-strength-visualizer/
 
 ---
 
-## 🙌 Author
+## Author
 Made by Yogesh Gawade.  
 Feel free to fork or improve this project.
