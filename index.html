@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Password Strength Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Password Strength Checker</h2>
+
+        <input type="text" id="passwordInput" placeholder="Type your password...">
+
+        <div class="strength-bar">
+            <div class="bar-fill" id="barFill"></div>
+        </div>
+
+        <p id="strengthText"></p>
+
+        <div class="suggest-box" id="suggestions">Start typing to see suggestions.</div>
+
+        <h4>Suggested Strong Password:</h4>
+        <div class="suggested-pass-box" id="suggestedBox">Type a password to get a strong suggestion.</div>
+
+        <button class="copy-btn" id="copyBtn">Copy Suggested Password</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
